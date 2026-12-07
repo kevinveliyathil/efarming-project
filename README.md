@@ -1,6 +1,8 @@
-eFarming
-
+🌾 eFarming
 A direct-to-consumer marketplace that connects local farmers with customers — no middlemen, fair prices, fresh produce.
+
+Show Image Show Image Show Image Show Image
+
 🌱 About the Project
 
 Small and local farmers often lose a large share of their income to intermediaries, while consumers pay more for produce that is less fresh. eFarming is a full-stack Django web application that closes this gap by letting farmers list their crops directly and letting customers buy them with transparent pricing and order tracking.
@@ -33,14 +35,16 @@ Monitor orders, disputes, and payouts
 Manage soil test requests and assign agents
 Site settings: contact details, working hours, announcements, and maintenance mode
 Review farmer suggestions
-🛠️ Tech Stack
-Layer	Technology
-Backend	Python, Django
-Database	SQLite (development)
-Frontend	Django Templates, HTML, CSS, JavaScript
-Media	Django file/image uploads (Pillow)
-IDE	PyCharm
 
+🛠️ Tech Stack
+
+Layer	Technology
+
+Backend	  :Python, Django
+Database  :SQLite (development)
+Frontend  :Django Templates, HTML, CSS, JavaScript
+Media	  :Django file/image uploads (Pillow)
+IDE       :PyCharm
 
 📂 Project Structure
 text
@@ -57,41 +61,48 @@ efarming-project/
 ├── manage.py              # Django management utility
 └── README.md
 
-Adjust folder names above if your layout differs.
+
 
 🗄️ Data Model
 
 The main_app application is built around the following core models:
 
-Model	Purpose
-FarmerProfile	Farmer details, approval status, land area, soil pH, wallet
-CustomerProfile	Customer contact, address, and wallet balance
-AdminProfile	Administrator profile
-Crop	Produce listings (name, category, price/kg, stock, image)
-CartItem	Items a customer has added to their cart
-Order	Purchases with quantity, total price, payment ID, and status
-Dispute	Issues raised against an order
-Payout	Farmer payout requests
-PHTestRequest	Soil pH test bookings and assigned agents
-ChatMessage	One-to-one messages between users
-FarmerMessage	Enquiries sent to farmers
-Suggestion	Feedback sent to the admin
-DailyStats	Daily visitor counts per farmer
-ActivityLog	Farmer dashboard activity feed
-SiteSettings / SiteSetting	Maintenance mode, announcements, contact info
+Model	        Purpose
+
+FarmerProfile	:Farmer details, approval status, land area, soil pH, wallet
+CustomerProfile	:Customer contact, address, and wallet balance
+AdminProfile	:Administrator profile
+Crop	        :Produce listings (name, category, price/kg, stock, image)
+CartItem	:Items a customer has added to their cart
+Order	        :Purchases with quantity, total price, payment ID, and status
+Dispute	        :Issues raised against an order
+Payout	        :Farmer payout requests
+PHTestRequest	:Soil pH test bookings and assigned agents
+ChatMessage	:One-to-one messages between users
+FarmerMessage	:Enquiries sent to farmers
+Suggestion	:Feedback sent to the admin
+DailyStats	:Daily visitor counts per farmer
+ActivityLog	:Farmer dashboard activity feed
+SiteSettings 	:Maintenance mode, announcements, contact info
 
 🚀 Getting Started
+
 Prerequisites
+
 Python 3.10 or higher
 pip and venv
 Git
+
+
 Installation
-Clone the repository
-bash
+
+1.Clone the repository
+
 git clone https://github.com/yourusername/efarming-project.git
 cd efarming-project
-Create and activate a virtual environment
-bash
+
+2.Create and activate a virtual environment
+
 # macOS / Linux
 python3 -m venv venv
 source venv/bin/activate
@@ -99,45 +110,36 @@ source venv/bin/activate
 # Windows
 python -m venv venv
 venv\Scripts\activate
-Install dependencies
-bash
+
+3.Install dependencies
+
 pip install django pillow
 
 (If a requirements.txt is available, use pip install -r requirements.txt instead.)
 
-Apply database migrations
-bash
+4.Apply database migrations
+
 python manage.py migrate
-Create an administrator account
-bash
+
+5.Create an administrator account
+
 python manage.py createsuperuser
-Start the development server
-bash
+
+6.Start the development server
+
 python manage.py runserver
+
 Open your browser at http://127.0.0.1:8000/
 
-💡 Usage
-Role	How to get started
+💡Usage
 
-Customer	Register, browse crops, add to cart, and place an order
-Farmer	Register, upload ID proof, wait for admin approval, then list your crops
-Admin	Log in at /admin/ to approve farmers and manage the platform
-🗺️ Roadmap
-[ ] Online payment gateway integration
-[ ] Email / SMS order notifications
-[ ] Product reviews and ratings
-[ ] Multi-language support
-[ ] REST API for a mobile app
-[ ] Deployment with PostgreSQL
-🤝 Contributing
+Role	      How to get started
 
-Contributions are welcome!
+Customer      Register, browse crops, add to cart, and place an order
+Farmer	      Register, upload ID proof, wait for admin approval, then list your crops
+Admin	      Log in at /admin/ to approve farmers and manage the platform
 
-Fork the repository
-Create a feature branch: git checkout -b feature/your-feature
-Commit your changes: git commit -m "Add your feature"
-Push to the branch: git push origin feature/your-feature
-Open a Pull Request
+
 📄 License
 
 This project is licensed under the MIT License. See the LICENSE file for details.

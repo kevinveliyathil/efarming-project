@@ -47,20 +47,18 @@ Media	  :Django file/image uploads (Pillow)
 IDE       :PyCharm
 
 📂 Project Structure
-text
-efarming-project/
-├── efarming_project/      # Project settings, URLs, WSGI/ASGI config
-├── main_app/              # Core application (models, views, templates)
-│   ├── models.py
-│   ├── views.py
-│   ├── urls.py
-│   ├── templates/
-│   └── static/
-├── media/                 # User-uploaded files (crop images, ID proofs, photos)
-├── db.sqlite3             # Development database
-├── manage.py              # Django management utility
-└── README.md
-
+Folder / File	        Description
+efarming_project/	Project settings, URL configuration, WSGI/ASGI
+main_app/	        Core application
+main_app/models.py	Database models (crops, orders, profiles, etc.)
+main_app/views.py	Request handling and business logic
+main_app/urls.py	App-level URL routes
+main_app/templates/	HTML templates
+main_app/static/	CSS, JavaScript, and images
+media/	                User uploads (crop images, ID proofs, profile photos)
+db.sqlite3	        Development database
+manage.py	        Django command-line utility
+README.md	        Project documentation
 
 
 🗄️ Data Model

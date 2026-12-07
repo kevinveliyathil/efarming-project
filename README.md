@@ -81,18 +81,15 @@ ActivityLog	Farmer dashboard activity feed
 SiteSettings / SiteSetting	Maintenance mode, announcements, contact info
 
 🚀 Getting Started
-
 Prerequisites
 Python 3.10 or higher
 pip and venv
 Git
-
 Installation
 Clone the repository
 bash
 git clone https://github.com/yourusername/efarming-project.git
 cd efarming-project
-
 Create and activate a virtual environment
 bash
 # macOS / Linux
@@ -118,6 +115,7 @@ Start the development server
 bash
 python manage.py runserver
 Open your browser at http://127.0.0.1:8000/
+
 💡 Usage
 Role	How to get started
 
